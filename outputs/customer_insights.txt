@@ -1,0 +1,32 @@
+CONSUMERDNA - CUSTOMER SEGMENT ANALYSIS
+
+CUSTOMER SEGMENTS IDENTIFIED
+
+Cluster 1 → Average Customers
+
+Cluster 2 → High Income, High Spending Customers
+
+Cluster 3 → Low Income, High Spending Customers
+
+Cluster 4 → High Income, Low Spending Customers
+
+Cluster 5 → Low Income, Low Spending Customers
+
+SILHOUETTE SCORE
+The clustering model achieved a good silhouette score, indicating effective customer segmentation.
+
+BUSINESS INSIGHTS
+
+* Premium customers can be targeted with luxury marketing.
+* Budget customers may respond better to discounts and offers.
+* High-spending customers are valuable for retention strategies.
+* Customer segmentation helps improve personalized marketing.
+
+PREDICTION SYSTEM
+The AI model can predict customer segments using:
+
+* Annual Income
+* Spending Score
+
+PROJECT STATUS
+ConsumerDNA customer segmentation system executed successfully.
